@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data:; object-src 'none'; base-uri 'self'; form-action 'self'">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
+  <meta name="theme-color" content="#080b09">
+  <meta name="description" content="VOLTEASE — electric mobility, made simple. Download the official Android app and get the latest updates.">
+  <title>VOLTEASE — Move smarter.</title>
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="icon" href="icons/icon-192.png">
+  <link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="glow glow-one"></div><div class="glow glow-two"></div>
+  <header class="nav wrap">
+    <a class="brand" href="#home" aria-label="VOLTEASE home"><span class="brand-mark">V</span><span>VOLT<span class="green">EASE</span></span></a>
+    <nav><a href="#features">Features</a><a href="#updates">Updates</a><a href="#support">Support</a></nav>
+    <a class="nav-cta" href="#download">Get the app <span>↗</span></a>
+  </header>
+
+  <main id="home">
+    <section class="hero wrap">
+      <div class="hero-copy">
+        <div class="eyebrow"><span class="live-dot"></span> THE OFFICIAL VOLTEASE APP</div>
+        <h1>Move smarter.<br><span class="gradient-text">Live electric.</span></h1>
+        <p class="hero-sub">Your ride. Your freedom. One simple app.</p>
+        <p class="muted">Discover a smarter way to explore electric mobility with VOLTEASE. Get the official Android app and stay up to date.</p>
+        <div class="hero-actions">
+          <a class="button primary" href="#download">Download for Android <span>↓</span></a>
+          <a class="button secondary" href="#features">Explore VOLTEASE</a>
+          <button class="button secondary" id="installApp" type="button" hidden>Install web app</button>
+        </div>
+        <div class="trust-line"><span class="check">✓</span> Official download · Latest release · Android</div>
+      </div>
+      <div class="hero-art">
+        <div class="orbit orbit-a"></div><div class="orbit orbit-b"></div>
+        <div class="phone">
+          <div class="phone-top"><span>9:41</span><span>● ● ●</span></div>
+          <div class="phone-logo"><span class="brand-mark">V</span><b>VOLTEASE</b></div>
+          <div class="phone-kicker">YOUR NEXT RIDE</div>
+          <div class="phone-title">Go beyond<br><em>ordinary.</em></div>
+          <div class="scooter-art"><div class="scooter-handle"></div><div class="scooter-body"></div><div class="scooter-seat"></div><div class="wheel wheel-left"></div><div class="wheel wheel-right"></div></div>
+          <div class="phone-bottom"><span>Electric mobility</span><span class="mini-arrow">↗</span></div>
+        </div>
+        <div class="floating-tag"><span class="live-dot"></span> ELECTRIC. EFFORTLESS.</div>
+      </div>
+    </section>
+
+    <section class="stats wrap">
+      <div><strong>01</strong><span>Official app hub</span></div>
+      <div><strong>24/7</strong><span>Updates available online</span></div>
+      <div><strong>100%</strong><span>VOLTEASE experience</span></div>
+    </section>
+
+    <section class="section wrap" id="features">
+      <div class="section-head"><div class="eyebrow">MADE FOR YOUR JOURNEY</div><h2>Everything in<br><span class="green">one place.</span></h2></div>
+      <div class="feature-grid">
+        <article class="feature-card"><div class="feature-icon">↗</div><h3>Simple experience</h3><p>A clean, easy-to-use experience designed around electric mobility.</p></article>
+        <article class="feature-card"><div class="feature-icon">↓</div><h3>Latest version</h3><p>Find the current official Android app release in one trusted place.</p></article>
+        <article class="feature-card"><div class="feature-icon">✳</div><h3>Stay updated</h3><p>Check release notes to see what is new and what has changed.</p></article>
+      </div>
+    </section>
+
+    <section class="download-section" id="download">
+      <div class="download-card wrap">
+        <div><div class="eyebrow"><span class="live-dot"></span> VOLTEASE FOR ANDROID</div><h2>Your next move<br>starts here.</h2><p class="muted">Download the official VOLTEASE Android app.</p></div>
+        <div class="download-action">
+          <div class="version-label">LATEST VERSION <b id="version">Coming soon</b></div>
+          <a class="button primary download-button" id="downloadLink" href="#" aria-disabled="true">APK coming soon <span>↓</span></a>
+          <small id="downloadNote">The official APK will be available here soon.</small>
+        </div>
+      </div>
+    </section>
+
+    <section class="section wrap" id="install">
+      <div class="section-head"><h2>Install in<br><span class="green">3 steps.</span></h2></div>
+      <div class="feature-grid">
+        <article class="feature-card"><h3>1. Download</h3><p>Tap the download button on your Android phone.</p></article>
+        <article class="feature-card"><h3>2. Allow</h3><p>Open the file. If Android asks, allow your browser to install this app.</p></article>
+        <article class="feature-card"><h3>3. Install</h3><p>Tap Install, then open VOLTEASE.</p></article>
+      </div>
+    </section>
+
+    <section class="section wrap updates" id="updates">
+      <div class="section-head"><div class="eyebrow">WHAT'S NEW</div><h2>Always moving<br><span class="green">forward.</span></h2></div>
+      <div class="update-panel">
+        <div class="update-badge">LATEST RELEASE</div>
+        <div><h3 id="updateTitle">VOLTEASE is getting ready</h3><p id="updateText">The first official app release will be announced here. Check back soon for new features and improvements.</p><span class="update-date" id="updateDate">Release date: To be announced</span></div>
+        <span class="update-arrow">↗</span>
+      </div>
+    </section>
+
+    <section class="support wrap" id="support">
+      <div><div class="eyebrow">NEED A HAND?</div><h2>We're here<br>to help.</h2></div>
+      <div class="support-right"><p class="muted">Questions about installing the app or a new update? Contact the VOLTEASE team.</p><a class="text-link" id="supportEmail" href="mailto:support@voltease.in">Contact support <span>↗</span></a></div>
+    </section>
+  </main>
+
+  <footer class="footer wrap"><a class="brand" href="#home"><span class="brand-mark">V</span><span>VOLT<span class="green">EASE</span></span></a><span>© <span id="year"></span> VOLTEASE. All rights reserved.</span><span>Move smarter.</span></footer>
+  <script src="config.js" defer></script><script src="script.js" defer></script><script src="pwa.js" defer></script>
+</body>
+</html>
