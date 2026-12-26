@@ -1,6 +1,6 @@
 // Network first: online visitors always get the newest files; the cache is the offline copy.
-const CACHE = "voltease-site-v3";
-const CORE = ["./", "index.html", "style.css", "config.js", "script.js", "manifest.webmanifest", "icons/icon-192.png"];
+const CACHE = "voltease-site-v4";
+const CORE = ["./", "index.html", "style.css", "config.js", "script.js", "manifest.webmanifest", "icon-192.png"];
 
 self.addEventListener("install", (e) => {
   e.waitUntil(caches.open(CACHE).then((c) => c.addAll(CORE.map((u) => new Request(u, { cache: "reload" })))).then(() => self.skipWaiting()));
